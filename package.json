@@ -1,0 +1,26 @@
+{
+  "name": "propertys-nui",
+  "version": "1.0.0",
+  "description": "FiveM NUI — painel administrativo de propriedades (Vue 3 + Tailwind 3)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vueuse/core": "^11.3.0",
+    "maska": "^3.2.0",
+    "vue": "^3.5.38"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.4",
+    "autoprefixer": "^10.5.1",
+    "postcss": "^8.5.15",
+    "tailwindcss": "^3.4.19",
+    "terser": "^5.48.0",
+    "vite": "^5.4.21"
+  },
+  "packageManager": "pnpm@10.28.2"
+}
